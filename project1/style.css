@@ -1,0 +1,66 @@
+/* style.css */
+body {
+  font-family: 'Poppins', sans-serif; /* modern font */
+  background: url("image.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.weather-app {
+  text-align: center;
+
+  /* Glassmorphism effect */
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+
+  padding: 30px 20px;
+  border-radius: 20px;
+
+  /* Floating effect */
+  box-shadow: 
+    0 8px 16px rgba(0,0,0,0.2),  
+    0 4px 8px rgba(0,0,0,0.1);
+
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.weather-app:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 16px 24px rgba(0,0,0,0.3), 
+    0 8px 16px rgba(0,0,0,0.2);
+}
+input {
+  padding: 8px;
+  width: 100%;          
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;  
+  display: block;       
+}
+
+button {
+  padding: 8px 20px;       /* smaller size */
+  border: none;
+  border-radius: 6px;
+  background: #0072ff;
+  color: white;
+  cursor: pointer;
+  display: block;          /* put it below input */
+  margin: 0 auto;          /* center align */
+}
+
+button:hover {
+  background: #0056cc;
+}
+
+#weather-result {
+  margin-top: 20px;
+  font-size: 18px;
+}
